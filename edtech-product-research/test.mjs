@@ -11,3 +11,26 @@ test('private fields and private links fail closed',()=>{const d=structuredClone
 test('unsafe URLs fail closed',()=>{const d=structuredClone(data);d.products[0].website='javascript:alert(1)';assert.throws(()=>validate(d));});
 test('old announcements cannot be counted as current updates',()=>{const d=structuredClone(data);d.issues[0].eventIds.push('speak-20261020-tutor-call');assert.throws(()=>validate(d));});
 test('DST window preserves local noon, not fixed 168 hours',()=>{const i=data.issues.find(i=>i.id==='2026-11-02-preview');assert(i,'首期历史不得删除');assert.equal((Date.parse(i.windowEnd)-Date.parse(i.windowStart))/3600000,169);for(const x of [i.windowStart,i.windowEnd])assert.equal(new Intl.DateTimeFormat('en-US',{timeZone:i.timezone,hour:'numeric',hourCycle:'h23'}).format(new Date(x)),'12');});
+ test('catalog snapshot is complete and preserves all original product IDs',()=>{
+ assert.equal(data.catalogSync.sourceCount,111);
+ assert.equal(data.products.filter(p=>p.catalog).length,111);
+ assert.equal(new Set(data.products.map(p=>p.name)).size,111);
+ for(const id of ['d2l-lumi','khanmigo','magicschool','speak','openmaic','gauth'])assert(data.products.some(p=>p.id===id));
+ for(const p of data.products)assert.equal(Object.keys(p.catalog.fields).length,20);
+});
+test('catalog import dates do not claim independent verification',()=>{
+ const p=data.products.find(p=>p.name==='ALEKS');assert.equal(p.verifiedAt,null);assert(p.catalog.syncedAt);
+ const d=structuredClone(data);delete d.products.find(row=>row.id===p.id).catalog;assert.throws(()=>validate(d));
+});
+test('catalog fields and website list also fail closed',()=>{
+ for(const bad of ['私人备注','原始分数','internalPageId']){const d=structuredClone(data);d.products[0].catalog.fields[bad]='secret';assert.throws(()=>validate(d));}
+ const d=structuredClone(data);d.products[0].catalog.websites.push('javascript:alert(1)');assert.throws(()=>validate(d));
+});
+test('discoveries are separate from dated releases and have evidence',()=>{
+ const i=data.issues.find(i=>i.id==='2026-11-30-catalog');assert.equal(i.discoveries.length,5);assert.equal(i.eventIds.length,0);assert.equal(i.catalogAddedCount,105);
+ const d=structuredClone(data);d.issues[0].discoveries[0].sources=[];assert.throws(()=>validate(d));
+});
+test('current timezone and historical timezone are independent',()=>{
+ assert.equal(data.schedule.timezone,'Asia/Shanghai');assert.equal(data.issues[0].timezone,'Asia/Shanghai');
+ assert.equal(data.issues.find(i=>i.id==='2026-11-02-preview').timezone,'America/Los_Angeles');
+});

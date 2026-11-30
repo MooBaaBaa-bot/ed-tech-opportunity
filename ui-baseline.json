@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-03",
-  "description": "Compact aligned headers for all five interiors; 32px desktop / 26px mobile titles. Reviewed alongside existing timeline, kraft palette and storage contracts.",
+  "reviewedAt": "2026-11-30",
+  "description": "Compact aligned headers for all five interiors; 32px desktop / 26px mobile titles. Reviewed alongside existing timeline, kraft palette and storage contracts. User-authorized product research cards, full catalog details, discovery section and paging reviewed on desktop and 390px mobile; shared theme, navigation, icons and storage key unchanged.",
   "files": {
     "emilia-kraft.css": "a774c861f1d66ab98a88c7b9acfcb7dfddf11f42270e81396b3610e536937f7b",
     "emilia-icons-LICENSE.txt": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
@@ -10,8 +10,8 @@
     "ai-product-tech-practice/style.css": "aac236925f48bf592d99d8526103d75886be38479398f1bf11ef71235b73db83",
     "ai-product-tech-practice/app.js": "828326d99242a1d47e92c25a361a84d1bb4db6d2ab48e72f7b515f38cda122d8",
     "ai-product-tech-practice/core.js": "54f604789e65a87608811a2e90564a09a7de1f343d3d85f5bd61f94eb8cfc2df",
-    "edtech-product-research/style.css": "2094526a38cffdf37327db03e7a85e8469784a219b974cbaeafdf42edd0a21a1",
-    "edtech-product-research/app.js": "c62a2a348fd61ddc630e6a1d8cb34894e7e5a1ebd21ba4d50eeaeed9ec0e17c4",
+    "edtech-product-research/style.css": "a3c44cae3659b4798ed0607336ea82a185b1d54d76a4a88e23ddf9ff6b9245ad",
+    "edtech-product-research/app.js": "b565a868fc9eceb09c99c409a4b3b75aba420d4af22a406ae54975d0c628880f",
     "emilia-assets/weekly.webp": "8957b83f994d0651c5f54c41ec4f49a866b8fc10a56d0180f91d645e83d59e76",
     "emilia-assets/design.webp": "a77c1b6da75951fadc8053f311c12e082b2f5584b38d6df82022d6b6cc8e51d0",
     "emilia-assets/opportunities.webp": "0302f4906fb3a9fc00b58f60bd76fa85326f22ea550d15f23d3463161798286e",
@@ -120,7 +120,7 @@
       "stylesheets": [
         {
           "rel": "stylesheet",
-          "href": "style.css?v=20261101"
+          "href": "style.css?v=20261130-catalog1"
         },
         {
           "id": "emilia-kraft-theme",
@@ -133,7 +133,7 @@
           "script",
           {
             "type": "module",
-            "src": "app.js?v=20261103-timeline1"
+            "src": "app.js?v=20261130-catalog1"
           },
           "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         ],
