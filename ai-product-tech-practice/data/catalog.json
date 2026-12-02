@@ -95,21 +95,44 @@
         "同一任务重复生成，比较结构、事实与表达变化"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "三次生成差异表",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Create chat completion — temperature / top_p",
+          "publisher": "OpenAI API Reference",
+          "url": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+          "verifiedAt": "2026-12-02",
+          "publishedAt": null
+        },
+        {
+          "title": "How to make your completions outputs consistent with the new seed parameter（已归档历史示例）",
+          "publisher": "OpenAI Cookbook",
+          "url": "https://developers.openai.com/cookbook/examples/reproducible_outputs_with_the_seed_parameter",
+          "verifiedAt": "2026-12-02",
+          "publishedAt": "2023-11-06"
+        },
+        {
+          "title": "Introducing study mode in ChatGPT",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-study-mode/",
+          "verifiedAt": "2026-12-02",
+          "publishedAt": "2025-07-29"
+        }
+      ],
       "relatedLessons": [
         "aptl-03",
         "aptl-05"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-04.v1.0.0.json",
+      "revisionNote": "首次发布。默认实验使用三份人为编写的模拟输出；不代表真实产品测量或学习效果研究。"
     },
     {
       "id": "aptl-05",
