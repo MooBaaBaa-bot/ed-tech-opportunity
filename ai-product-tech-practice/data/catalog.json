@@ -143,21 +143,44 @@
         "拆解语音练习的输入、识别、理解、生成与播放环节"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "语音练习流程与失败点",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Cloud Speech-to-Text overview — Speech requests",
+          "publisher": "Google Cloud",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/speech-to-text-requests",
+          "verifiedAt": "2026-12-07",
+          "publishedAt": null
+        },
+        {
+          "title": "Cloud Text-to-Speech basics — Speech synthesis",
+          "publisher": "Google Cloud",
+          "url": "https://docs.cloud.google.com/text-to-speech/docs/basics",
+          "verifiedAt": "2026-12-07",
+          "publishedAt": null
+        },
+        {
+          "title": "How Duolingo uses AI to Create the Perfect Speaking Practice",
+          "publisher": "Duolingo",
+          "url": "https://blog.duolingo.com/ai-and-video-call/",
+          "verifiedAt": "2026-12-07",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-04",
         "aptl-06"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-05.v1.0.0.json",
+      "revisionNote": "首次发布；使用虚构链路记录演练故障定位，未调用语音服务或测量真实产品性能。"
     },
     {
       "id": "aptl-06",
