@@ -191,21 +191,44 @@
         "为三类教育任务选择能力组合，说明限制与兜底"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "模型能力与教学场景对照",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Learn about Gemini Notebook — overview and availability",
+          "publisher": "Google Help",
+          "url": "https://support.google.com/gemininotebook/answer/16164461?hl=en",
+          "verifiedAt": "2026-12-09",
+          "publishedAt": null
+        },
+        {
+          "title": "Use chat in Gemini Notebook — sources and citations",
+          "publisher": "Google Help",
+          "url": "https://support.google.com/gemininotebook/answer/16179559?hl=en",
+          "verifiedAt": "2026-12-09",
+          "publishedAt": null
+        },
+        {
+          "title": "Cloud Speech-to-Text overview — Speech requests",
+          "publisher": "Google Cloud",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/speech-to-text-requests",
+          "verifiedAt": "2026-12-09",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-05",
         "aptl-07"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-06.v1.0.0.json",
+      "revisionNote": "首次发布；阶段成果使用三类虚构教学任务，不代表模型实测或学习效果验证。"
     },
     {
       "id": "aptl-07",
