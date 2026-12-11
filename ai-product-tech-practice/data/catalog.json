@@ -239,21 +239,37 @@
         "设计角色、目标、约束和用户输入，观察冲突"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "学伴角色指令与冲突记录",
-      "sources": [],
+      "sources": [
+        {
+          "title": "OpenAI Model Spec — chain of command; untrusted data; overview",
+          "publisher": "OpenAI",
+          "url": "https://model-spec.openai.com/2026-10-29.html",
+          "publishedAt": "2026-10-29",
+          "verifiedAt": "2026-12-11"
+        },
+        {
+          "title": "How Duolingo uses AI to Create the Perfect Speaking Practice",
+          "publisher": "Duolingo",
+          "url": "https://blog.duolingo.com/ai-and-video-call/",
+          "publishedAt": null,
+          "verifiedAt": "2026-12-11"
+        }
+      ],
       "relatedLessons": [
         "aptl-06",
         "aptl-08"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-07.v1.0.0.json",
+      "revisionNote": "首次发布；指令冲突使用人为编写的模拟输入与响应，不代表真实模型服从率测试。"
     },
     {
       "id": "aptl-08",
