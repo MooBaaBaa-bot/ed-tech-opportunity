@@ -131,6 +131,153 @@
       "url": "https://github.com/HKUDS/DeepTutor",
       "verifiedAt": "2026-11-30T08:02:00Z",
       "type": "官方产品页／仓库"
+    },
+    {
+      "id": "magic-dec2026",
+      "title": "MagicSchool：12 月 MagicDrop（2026-12-08）",
+      "url": "https://www.magicschool.ai/blog-posts/whats-new-december-2026",
+      "type": "官方功能公告",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "schoolai-classwork-dec2026",
+      "title": "SchoolAI：Classwork Review Beta 公告（2026-12-03）",
+      "url": "https://schoolai.canny.io/changelog",
+      "type": "官方更新日志",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "schoolai-classwork-help",
+      "title": "SchoolAI：纸面作业审核与评分边界",
+      "url": "https://help.schoolai.com/en/articles/18597422-score-paper-classwork-with-classwork-review-in-beta",
+      "type": "官方操作文档",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "openmaic-v160-release",
+      "title": "OpenMAIC v1.6.0 发布说明",
+      "url": "https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.0",
+      "type": "官方开源版本记录",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "openmaic-v161-release",
+      "title": "OpenMAIC v1.6.1 发布说明",
+      "url": "https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1",
+      "type": "官方开源版本记录",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "d2l-dec2026-notes",
+      "title": "Brightspace 2026 年 12 月版本说明与变更历史",
+      "url": "https://community.d2l.com/brightspace/kb/articles/35766-december-2026-20-26-12",
+      "type": "官方版本文档",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "jungle-home-20261214",
+      "title": "Jungle：课程材料转练习题与语音复习",
+      "url": "https://jungleai.com/",
+      "type": "官方资料",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "jungle-about-20261214",
+      "title": "Jungle：团队与学习设计原则",
+      "url": "https://jungleai.com/about",
+      "type": "官方资料",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "jungle-pricing-20261214",
+      "title": "Jungle：免费额度、Pro 与 Elite 功能",
+      "url": "https://jungleai.com/pricing",
+      "type": "官方套餐说明",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "jungle-terms-20261214",
+      "title": "Jungle：服务与上传内容条款",
+      "url": "https://jungleai.com/terms-of-service",
+      "type": "官方条款",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "knowt-home-20261214",
+      "title": "Knowt：课程材料、闪卡与考试准备",
+      "url": "https://knowt.com/",
+      "type": "官方资料",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "knowt-chat-help-20261214",
+      "title": "Knowt：创建和布置 Chat Tutor",
+      "url": "https://help.knowt.com/en/articles/16905153-how-to-create-and-assign-a-chat-tutor",
+      "type": "官方操作文档",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "knowt-plans-20261214",
+      "title": "Knowt：学生订阅方案",
+      "url": "https://knowt.com/plans",
+      "type": "官方套餐说明",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "rori-home-20261214",
+      "title": "Rori：WhatsApp 数学学习入口",
+      "url": "https://rori.ai/",
+      "type": "官方资料",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "rori-about-20261214",
+      "title": "Rori：微课、反馈与按表现调节难度",
+      "url": "https://rori.ai/about",
+      "type": "官方资料",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "rori-paper-2024",
+      "title": "Rori 加纳早期研究：研究设计、样本与局限（第 4–8 页）",
+      "url": "https://arxiv.org/pdf/2402.09809",
+      "type": "原始研究；作者含产品方，不视为完全独立评估",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "rori-impact-20261214",
+      "title": "Rising Academies：早期研究与 2026–2027 新试验",
+      "url": "https://www.risingacademies.com/impact",
+      "type": "机构对研究的说明",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "speak-blog-20261214",
+      "title": "Speak：官方博客检查范围",
+      "url": "https://www.speak.com/blog",
+      "type": "官方博客索引",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "studyfetch-blog-20261214",
+      "title": "StudyFetch：团队文章索引检查范围",
+      "url": "https://www.studyfetch.com/blog/author/studyfetch-team",
+      "type": "官方博客索引",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "hyperknow-blog-20261214",
+      "title": "Hyperknow：公开博客检查范围",
+      "url": "https://www.hyperknow.io/blogs",
+      "type": "官方博客索引",
+      "verifiedAt": "2026-12-14T05:27:11Z"
+    },
+    {
+      "id": "snorkl-home-20261214",
+      "title": "Snorkl：公开功能页检查范围",
+      "url": "https://www.snorkl.app/",
+      "type": "官方功能说明",
+      "verifiedAt": "2026-12-14T05:27:11Z"
     }
   ],
   "products": [
@@ -150,8 +297,8 @@
       "productStatus": "官方文档可访问；具体机构权限待核验",
       "completeness": "中：聚焦测验流程，未覆盖整个套件",
       "evidence": "功能：官方操作文档；学习效果：本次未评估独立研究",
-      "verifiedAt": "2026-10-31T17:15:00Z",
-      "updatedAt": "2026-10-31T17:15:00Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "由课程材料生成题目",
         "可选认知层级与学习成果",
@@ -206,6 +353,14 @@
           "sources": [
             "d2l-intro"
           ]
+        },
+        {
+          "label": "2026-12-14 部分字段复核",
+          "text": "12 月版本文档于 12 月 3 日加入 Lumi Tutor 更新；本次按历史补收录，未确认单个租户启用日。",
+          "type": "官方文档复核；非实测",
+          "sources": [
+            "d2l-dec2026-notes"
+          ]
         }
       ],
       "unknowns": [
@@ -214,7 +369,7 @@
         "生成反馈能否提高迁移与延迟保持"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-31",
         "websites": [
           "https://www.d2l.com/lumi/"
@@ -313,7 +468,7 @@
         "教师可见对话范围与具体处置流程"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-31",
         "websites": [
           "https://www.khanmigo.ai/"
@@ -359,8 +514,8 @@
       "productStatus": "官方发布更新；功能依套餐和学区设置而异",
       "completeness": "中：本期重点为编辑与使用边界",
       "evidence": "官方功能公告；未进行登录实测或独立效果评估",
-      "verifiedAt": "2026-10-31T17:15:00Z",
-      "updatedAt": "2026-10-31T17:15:00Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "教学计划与课堂材料工具",
         "基于自定义标准的写作反馈",
@@ -407,6 +562,14 @@
           "sources": [
             "magic-home"
           ]
+        },
+        {
+          "label": "2026-12-14 部分字段复核",
+          "text": "本次复核 12 月 8 日学生档案、测验协作与 Printables 公告；套餐与控制边界见事件，不更新此前原库分析。",
+          "type": "官方文档复核；非实测",
+          "sources": [
+            "magic-dec2026"
+          ]
         }
       ],
       "unknowns": [
@@ -415,7 +578,7 @@
         "节省备课时间是否转化为学习质量提升"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.magicschool.ai/"
@@ -461,7 +624,7 @@
       "completeness": "中：口语闭环已核验，套餐与语种边界待补",
       "evidence": "官方功能说明；不把用户评论或练习量当能力增益",
       "verifiedAt": "2026-10-31T17:15:00Z",
-      "updatedAt": "2026-10-31T17:15:00Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "Learn → Practice → Apply 学习循环",
         "开放话题 AI 通话",
@@ -499,6 +662,14 @@
           "sources": [
             "speak-call"
           ]
+        },
+        {
+          "label": "2026-12-14 更新追踪范围",
+          "text": "检查官方博客索引，未确认本窗口新增功能公告；不等于产品没有变化。",
+          "type": "检索范围与限制",
+          "sources": [
+            "speak-blog-20261214"
+          ]
         }
       ],
       "unknowns": [
@@ -507,7 +678,7 @@
         "线下陌生话题交流的迁移效果"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.speak.com/"
@@ -552,8 +723,8 @@
       "productStatus": "开源版本 v1.3.0 已发布；不等同于在线站点已升级",
       "completeness": "中：发布文档充分，教学效果与在线状态待补",
       "evidence": "官方代码与版本说明；未将开源能力当作线上实测",
-      "verifiedAt": "2026-10-31T17:15:00Z",
-      "updatedAt": "2026-10-31T17:15:00Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "对话式课程创建与页面编辑",
         "知识库材料复用",
@@ -599,6 +770,15 @@
           "sources": [
             "openmaic-repo"
           ]
+        },
+        {
+          "label": "2026-12-14 部分字段复核",
+          "text": "已核对 12 月 2 日 v1.6.0、12 月 4 日 v1.6.1 官方版本；在线体验站未验证，不覆盖历史版本描述。",
+          "type": "官方文档复核；非实测",
+          "sources": [
+            "openmaic-v160-release",
+            "openmaic-v161-release"
+          ]
         }
       ],
       "unknowns": [
@@ -607,7 +787,7 @@
         "课堂角色互动相对单一辅导的增益"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://open.maic.chat/"
@@ -705,7 +885,7 @@
         "即时作答正确率与长期独立解题表现"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-09-20",
         "websites": [
           "https://www.gauth.com/"
@@ -762,7 +942,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-31",
         "websites": [
           "https://aicosmos.ai/chat"
@@ -818,7 +998,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.aleks.com/"
@@ -874,7 +1054,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://amiralearning.com/"
@@ -930,7 +1110,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://arist.com/"
@@ -986,7 +1166,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://www.blackboard.com/solutions/lms/ai"
@@ -1042,7 +1222,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://bodyswaps.co/"
@@ -1099,7 +1279,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-31",
         "websites": [
           "https://www.bohrium.com/"
@@ -1155,7 +1335,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://brainly.com/"
@@ -1211,7 +1391,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.briskteaching.com/"
@@ -1267,7 +1447,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://buddy.ai/"
@@ -1323,7 +1503,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.busuu.com/en/languages/language-learning-with-busuu-conversations"
@@ -1379,7 +1559,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://campus.edu/"
@@ -1435,7 +1615,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.carnegielearning.com/solutions/math/mathia"
@@ -1491,7 +1671,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.cengage.com/ai/student-assistant/"
@@ -1547,7 +1727,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.century.tech/"
@@ -1603,7 +1783,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://chalktalk.com/"
@@ -1659,7 +1839,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://chatgpt.com/studymode",
@@ -1716,7 +1896,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://classcompanion.com/"
@@ -1772,7 +1952,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://claude.com/solutions/education"
@@ -1828,7 +2008,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://code.org/en-US/tools/ai-tutor"
@@ -1884,7 +2064,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.coursera.support/s/article/learner-000002224?language=en_US"
@@ -1940,7 +2120,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://curipod.com/"
@@ -2005,7 +2185,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://curohq.com/"
@@ -2070,7 +2250,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://deeptutor.info/"
@@ -2126,7 +2306,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://web.diffit.me/"
@@ -2182,7 +2362,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.discoveryeducation.com/solutions/math/dreambox-math/"
@@ -2239,7 +2419,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.duolingo.com/max"
@@ -2295,7 +2475,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://github.com/EduNLP/edu-convokit"
@@ -2351,7 +2531,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://tools4ds-ai-tutor.hf.space/"
@@ -2407,7 +2587,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://www.educhat.top/"
@@ -2463,7 +2643,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.ello.com/"
@@ -2519,7 +2699,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://elsaspeak.com/en"
@@ -2575,7 +2755,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://flintk12.com/"
@@ -2631,7 +2811,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.gauthmath.com/"
@@ -2687,7 +2867,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://workspace.google.com/products/gemini-notebook/"
@@ -2743,7 +2923,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://genio.co/"
@@ -2808,7 +2988,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://gizmo.ai/"
@@ -2864,7 +3044,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://learning.google.com/experiments/learn-about"
@@ -2920,7 +3100,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://www.graide.co.uk/"
@@ -2976,7 +3156,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.honor.education/"
@@ -3020,7 +3200,7 @@
       "completeness": "中",
       "evidence": "已复核下方带来源的功能说明；研究库其余字段待核实",
       "verifiedAt": "2026-11-30T08:02:00Z",
-      "updatedAt": "2026-11-30T08:02:00Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "从课程文件和 Canvas LMS 自动识别任务、截止日期与学习重点",
         "建立长期“学习者画像”，记忆课程背景、目标与学习方式",
@@ -3036,13 +3216,21 @@
           "sources": [
             "official-hyperknow-20261130"
           ]
+        },
+        {
+          "label": "2026-12-14 更新追踪范围",
+          "text": "检查公开博客目录，未获得可确认的本窗口功能发布日期；New 标签不作为日期依据。",
+          "type": "检索范围与限制",
+          "sources": [
+            "hyperknow-blog-20261214"
+          ]
         }
       ],
       "unknowns": [
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-08",
         "websites": [
           "https://agent.hyperknow.io/"
@@ -3098,7 +3286,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.ixl.com/"
@@ -3154,7 +3342,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.kira-learning.com/"
@@ -3210,7 +3398,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://knowunity.com/"
@@ -3266,7 +3454,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.kyronlearning.com/"
@@ -3322,7 +3510,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://learnium.io/"
@@ -3378,7 +3566,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.learnwise.ai/products/ai-tutor"
@@ -3434,7 +3622,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://learning.linkedin.com/product/ai"
@@ -3490,7 +3678,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://lobsterai.youdao.com/"
@@ -3546,7 +3734,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.loora.com/"
@@ -3602,7 +3790,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.macmillanlearning.com/college/us/digital/achieve/ai-student-tutor"
@@ -3658,7 +3846,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.mathgpt.ai/"
@@ -3715,7 +3903,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.memo.cards/"
@@ -3771,7 +3959,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://coach.microsoft.com/"
@@ -3827,7 +4015,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.mindgrasp.ai/"
@@ -3883,7 +4071,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://www.morso.app/"
@@ -3939,7 +4127,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.multiverse.io/"
@@ -3995,7 +4183,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.nectir.io/"
@@ -4051,7 +4239,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://www.oatutor.io/"
@@ -4107,7 +4295,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://www.pandio.online/"
@@ -4163,7 +4351,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://www.perlego.com/research-assistant"
@@ -4219,7 +4407,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://www.playgroundiep.com/"
@@ -4275,7 +4463,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://www.powerschool.com/solutions/powerschool-ai/powerbuddy/"
@@ -4331,7 +4519,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://praktika.ai/"
@@ -4387,7 +4575,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://praxilabs.com/"
@@ -4443,7 +4631,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://preply.com/"
@@ -4499,7 +4687,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://qanda.ai/en"
@@ -4555,7 +4743,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://quizlet.com/features/ai-study-tools"
@@ -4611,7 +4799,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://sanalabs.com/products/sana-learn/"
@@ -4654,20 +4842,30 @@
       "productStatus": "活跃",
       "completeness": "高",
       "evidence": "研究库记录，尚未独立复核",
-      "verifiedAt": null,
-      "updatedAt": "2026-11-30T08:02:00Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "从教师材料快速生成课程、活动与评价",
         "支持按年级和学习需求进行差异化",
         "减少备课、批改和反馈的重复劳动",
         "教师拥有审核、编辑和发布控制权"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "label": "2026-12-14 部分字段复核",
+          "text": "12 月 3 日公布纸面作业审核 Beta；12 月 14 日补收录。分数为建议、教师确认后生效，不支持作文反馈。",
+          "type": "官方文档复核；非实测",
+          "sources": [
+            "schoolai-classwork-dec2026",
+            "schoolai-classwork-help"
+          ]
+        }
+      ],
       "unknowns": [
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://schoolai.com/"
@@ -4723,7 +4921,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.sectionai.com/"
@@ -4779,7 +4977,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://www.smartick.com/"
@@ -4823,7 +5021,7 @@
       "completeness": "高",
       "evidence": "已复核下方带来源的功能说明；研究库其余字段待核实",
       "verifiedAt": "2026-11-30T08:02:00Z",
-      "updatedAt": "2026-11-30T08:02:00Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "同时理解语音、书写和绘图等多模态推理",
         "重视学生解释过程而非只判断答案",
@@ -4838,13 +5036,21 @@
           "sources": [
             "official-snorkl-20261130"
           ]
+        },
+        {
+          "label": "2026-12-14 更新追踪范围",
+          "text": "复查公开功能页和定向检索；仍可确认语音/白板解释与反馈定位，未确认本窗口的新公告。",
+          "type": "检索范围与限制",
+          "sources": [
+            "snorkl-home-20261214"
+          ]
         }
       ],
       "unknowns": [
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://snorkl.app/"
@@ -4900,7 +5106,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://sophira.app/"
@@ -4956,7 +5162,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.speakx.ai/"
@@ -5012,7 +5218,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://squirrelai.com/"
@@ -5056,19 +5262,28 @@
       "completeness": "低",
       "evidence": "研究库记录，尚未独立复核",
       "verifiedAt": null,
-      "updatedAt": "2026-11-30T08:02:00Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
       "highlights": [
         "把课程资料转为笔记、测验、闪卡或学习路径",
         "根据目标和测验表现调整学习内容",
         "结合主动回忆与间隔复习提升保持度",
         "支持文档、网页、视频或笔记等多种来源"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "label": "2026-12-14 更新追踪范围",
+          "text": "检查团队博客索引及定向检索，未确认本窗口可引用的新功能公告；索引覆盖不完整。",
+          "type": "检索范围与限制",
+          "sources": [
+            "studyfetch-blog-20261214"
+          ]
+        }
+      ],
       "unknowns": [
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.studyfetch.com/"
@@ -5124,7 +5339,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.synthesis.com/tutor"
@@ -5180,7 +5395,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://teachfx.com/"
@@ -5236,7 +5451,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://tophat.com/features/ace-ai/"
@@ -5292,7 +5507,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://edunlp.stanford.edu/projects/tutor-copilot"
@@ -5348,7 +5563,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://tutorapp.pl/"
@@ -5404,7 +5619,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://tutorforeverything.com/"
@@ -5460,7 +5675,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-25",
         "websites": [
           "https://business-support.udemy.com/hc/en-us/articles/27096117008279-How-to-access-and-use-the-Udemy-AI-Assistant"
@@ -5516,7 +5731,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://unimake.io/"
@@ -5572,7 +5787,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://uplimit.com/"
@@ -5628,7 +5843,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.vaia.com/en-us/"
@@ -5684,7 +5899,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://wayground.com/"
@@ -5740,7 +5955,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-29",
         "websites": [
           "https://nextlab.asu.edu/whatsapp-learning-chatbot/"
@@ -5796,7 +6011,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://www.workera.ai/"
@@ -5852,7 +6067,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://ask.mathcn.com/"
@@ -5908,7 +6123,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-26",
         "websites": [
           "https://yoodli.ai/"
@@ -5964,7 +6179,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.offcn.com/"
@@ -6020,7 +6235,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.tal.com/zh-cn/news/detail/3030"
@@ -6076,7 +6291,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://qingyun.huawei.com/tablets/qingyun-c5e-2nd/"
@@ -6133,7 +6348,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.xiaoyuanyingjian.com/"
@@ -6189,7 +6404,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://apps.apple.com/cn/app/%E5%B0%8F%E7%B2%BE%E9%BE%99/id6761455613"
@@ -6245,7 +6460,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.xdf.cn/info/202606/15229717.html"
@@ -6302,7 +6517,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.zhipuai.cn/"
@@ -6358,7 +6573,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.zhipuai.cn/"
@@ -6415,7 +6630,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-07-30",
         "websites": [
           "https://yangcongxueyuan.com/"
@@ -6472,7 +6687,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://edu.iflytek.com/solution/family/learning-pad"
@@ -6528,7 +6743,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://apps.apple.com/cn/app/%E8%B0%B7%E7%A7%AF%E5%85%BB%E8%82%B2%E6%A8%A1%E6%8B%9F/id6754871044"
@@ -6584,7 +6799,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.doubao.com/"
@@ -6640,7 +6855,7 @@
         "公司、创始人、融资、技术及学习效果等为研究库记录；仍需逐项核对原始来源，不能视为独立研究结论。"
       ],
       "catalog": {
-        "syncedAt": "2026-11-30T08:02:00Z",
+        "syncedAt": "2026-12-14T05:27:11Z",
         "recordCheckedAt": "2026-08-02",
         "websites": [
           "https://www.feixiangxingqiu.com/"
@@ -6666,6 +6881,300 @@
           "融资/阶段": "2026 年发布 2.0，已从单点资源生成升级到课堂教学闭环。",
           "状态": "活跃",
           "资料完整度": "中"
+        }
+      }
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "aliases": [],
+      "website": "https://jungleai.com/",
+      "category": "自主学习",
+      "company": "Jungle（法律主体本次未核实）",
+      "country": "本次未核实",
+      "scene": "大学课程复习、医学考试准备等；适用年龄下限待核实",
+      "summary": "将课件转为练习题，并结合语音提问与复习进度的学习工具。",
+      "status": "公开来源部分核验",
+      "productStatus": "公开服务；具体权限以账号与套餐为准",
+      "completeness": "中；20 项核心字段含明确待核实项",
+      "evidence": "官网与帮助文档核验；未注册、上传材料或实测",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
+      "highlights": [
+        "上传课件或提供链接后生成练习题",
+        "提供 Jojo 语音复习入口",
+        "提供考试风格题目与分层套餐"
+      ],
+      "facts": [
+        {
+          "label": "2026-12-14 建档范围",
+          "text": "本站从公开来源新建，不是原研究库导入，也不代表本周首发。已检查官网及使用入口，未验证登录后的完整学习流程。",
+          "type": "核验范围",
+          "sources": [
+            "jungle-home-20261214",
+            "jungle-about-20261214",
+            "jungle-pricing-20261214",
+            "jungle-terms-20261214"
+          ]
+        },
+        {
+          "label": "材料到练习",
+          "text": "官网提供材料上传、选择题及 Jojo 语音复习展示，应用入口为 app.jungleai.com；本次未生成题目。",
+          "type": "官方功能事实",
+          "sources": [
+            "jungle-home-20261214"
+          ]
+        },
+        {
+          "label": "教学设计与团队",
+          "text": "官网把主动学习、持续练习和反馈列为设计原则，并列出两名联合创始人；这些理念不等于效果已证实。",
+          "type": "官方理念",
+          "sources": [
+            "jungle-about-20261214"
+          ]
+        },
+        {
+          "label": "套餐与使用边界",
+          "text": "免费、Pro、Elite 权限不同；语音辅导的完整权益在高阶套餐。价格页金额动态加载，未据此承诺费用。",
+          "type": "官方套餐事实",
+          "sources": [
+            "jungle-pricing-20261214"
+          ]
+        },
+        {
+          "label": "证据与材料隐私",
+          "text": "题目质量图表来自厂商模型评分而非学生实验。上传真实课件前应核对内容授权和隐私条款，本次没有上传用户文件。",
+          "type": "证据边界",
+          "sources": [
+            "jungle-home-20261214",
+            "jungle-terms-20261214"
+          ]
+        }
+      ],
+      "unknowns": [
+        "Jungle 与历史名称 Wisdolia 的法律和品牌关系未核实，暂不添加为别名。",
+        "不同课程题目的准确性、干扰项质量与长期学习效果待实测。",
+        "注册地、融资、中文辅导和未成年人适用范围待核实。"
+      ],
+      "catalog": {
+        "origin": "public-research",
+        "syncedAt": "2026-12-14T05:27:11Z",
+        "recordCheckedAt": null,
+        "websites": [
+          "https://jungleai.com/"
+        ],
+        "fields": {
+          "公司": "Jungle（法律主体本次未核实）",
+          "国家/地区": "本次未核实",
+          "分类": "自主学习",
+          "一句话介绍": "将课件转为练习题，并结合语音提问与复习进度的学习工具。",
+          "产品亮点": "• 上传课件或提供链接后生成练习题\n• 提供 Jojo 语音复习入口\n• 提供考试风格题目与分层套餐",
+          "创始人/负责人": "Julian Alvarez（CEO）、David Glass（CPO），官网列为联合创始人",
+          "目标用户": "需要围绕课程材料复习的学生",
+          "学段/教育场景": "大学课程复习、医学考试准备等；适用年龄下限待核实",
+          "学科/能力领域": "跨学科课程复习；官网特别展示医学考试场景",
+          "教学法/学习机制": "官网提倡主动学习与刻意练习；是否实际提高迁移能力未验证",
+          "教育理念": "强调理解、持续行动与根据反馈再练习（官方理念）",
+          "个性化方式": "依据上传材料生成题目；复习量与考试风格权限依套餐而异",
+          "交互与内容来源": "学生课件、文件或链接；题目作答与语音对话",
+          "教师/管理员控制": "本次未核实班级管理或机构权限",
+          "核心技术": "官网确认 AI 题目生成与语音辅导；模型、检索与学习者建模实现未公开核实",
+          "学习评估/效果证据": "官网展示基于三个文档、由模型评委评分的题目比较；不是独立学习效果试验",
+          "商业模式": "免费限额，Pro/Elite 订阅；动态价格未读取到，不猜测金额",
+          "融资/阶段": "公开运营；融资未核实",
+          "状态": "公开入口可访问；未登录实测",
+          "资料完整度": "中：本站公开来源新建，非原研究库导入；未披露字段保持待核实。"
+        }
+      }
+    },
+    {
+      "id": "knowt",
+      "name": "Knowt",
+      "aliases": [],
+      "website": "https://knowt.com/",
+      "category": "综合学习",
+      "company": "Knowt Inc.",
+      "country": "本次未核实",
+      "scene": "中学与大学课程复习、AP/SAT/ACT 考试准备、教师布置对话任务",
+      "summary": "将课程材料转为复习资源，并支持教师按目标布置受监控的 AI 对话任务。",
+      "status": "公开来源部分核验",
+      "productStatus": "公开服务；具体权限以账号与套餐为准",
+      "completeness": "中；20 项核心字段含明确待核实项",
+      "evidence": "官网与帮助文档核验；未注册、上传材料或实测",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
+      "highlights": [
+        "材料转笔记、闪卡和练习测试",
+        "教师可设定 Chat Tutor 的角色与学习目标",
+        "支持语音或文字作答及任务分析"
+      ],
+      "facts": [
+        {
+          "label": "2026-12-14 建档范围",
+          "text": "本站从公开来源新建，不是原研究库导入，也不代表本周首发。已检查官网及使用入口，未验证登录后的完整学习流程。",
+          "type": "核验范围",
+          "sources": [
+            "knowt-home-20261214",
+            "knowt-chat-help-20261214",
+            "knowt-plans-20261214"
+          ]
+        },
+        {
+          "label": "学生材料工作流",
+          "text": "官网展示文件转笔记、闪卡、测试、语音复习与考试计划；首次发布日期不明，按本站新入库处理。",
+          "type": "官方功能事实",
+          "sources": [
+            "knowt-home-20261214"
+          ]
+        },
+        {
+          "label": "教师可配置的对话",
+          "text": "教师设定角色、目标、年级和语言，并在分配前预览；可限制语音/文字方式。文档列出学习目标评分和异常内容通知，不保证检测无漏报。",
+          "type": "官方操作文档",
+          "sources": [
+            "knowt-chat-help-20261214"
+          ]
+        },
+        {
+          "label": "订阅与效果边界",
+          "text": "Basic 与付费方案并存。学生使用教师分配的 Chat Tutor 无需订阅，但这不代表所有功能免费；官网通过率不构成独立因果证据。",
+          "type": "官方套餐事实与证据边界",
+          "sources": [
+            "knowt-plans-20261214",
+            "knowt-chat-help-20261214",
+            "knowt-home-20261214"
+          ]
+        }
+      ],
+      "unknowns": [
+        "AI 评分与教师评分的一致性、申诉/修改机制仍需核实。",
+        "数据保留、学校授权及不同语言的内容质量待核实。",
+        "官网与定价页用户规模数字不一致，本次不发布规模结论。"
+      ],
+      "catalog": {
+        "origin": "public-research",
+        "syncedAt": "2026-12-14T05:27:11Z",
+        "recordCheckedAt": null,
+        "websites": [
+          "https://knowt.com/"
+        ],
+        "fields": {
+          "公司": "Knowt Inc.",
+          "国家/地区": "本次未核实",
+          "分类": "综合学习",
+          "一句话介绍": "将课程材料转为复习资源，并支持教师按目标布置受监控的 AI 对话任务。",
+          "产品亮点": "• 材料转笔记、闪卡和练习测试\n• 教师可设定 Chat Tutor 的角色与学习目标\n• 支持语音或文字作答及任务分析",
+          "创始人/负责人": "本次未核实；帮助文档作者身份不等同创始人",
+          "目标用户": "学生、教师及使用班级任务的学校",
+          "学段/教育场景": "中学与大学课程复习、AP/SAT/ACT 考试准备、教师布置对话任务",
+          "学科/能力领域": "跨学科课程复习与标准化考试；语言、写作和代码对话任务",
+          "教学法/学习机制": "提取练习、间隔复习与目标导向对话；为机制归类，不是效果结论",
+          "教育理念": "围绕学习材料开展练习（编辑归纳）；官网成绩宣传未作为因果证据",
+          "个性化方式": "基于材料与教师目标生成活动；可设年级、语言和角色",
+          "交互与内容来源": "课程文件、课堂录音、视频和学生作答；录音须遵守课堂授权",
+          "教师/管理员控制": "预览任务、设截止时间/次数/评分显示；文档描述对话监控与异常通知",
+          "核心技术": "AI 材料生成、语音/文字导师、按目标评估；底层模型与准确性未独立核实",
+          "学习评估/效果证据": "Chat Tutor 按达成目标评估；自动得分有效性和长期学习增益待核实",
+          "商业模式": "免费 Basic 与付费学生方案；教师布置的 Chat Tutor 不要求学生另购订阅，不能推断所有 AI 功能免费",
+          "融资/阶段": "公开运营；融资未核实",
+          "状态": "公开入口可访问；未登录实测",
+          "资料完整度": "中：本站公开来源新建，非原研究库导入；未披露字段保持待核实。"
+        }
+      }
+    },
+    {
+      "id": "rori",
+      "name": "Rori",
+      "aliases": [],
+      "website": "https://rori.ai/",
+      "category": "数学",
+      "company": "Rising Academies",
+      "country": "加纳等非洲教育场景；注册地未核实",
+      "scene": "中小学数学补强及基础数学重学",
+      "summary": "通过 WhatsApp 提供微课、分步提示和按表现调整的数学练习。",
+      "status": "公开来源部分核验",
+      "productStatus": "公开服务；具体权限以账号与套餐为准",
+      "completeness": "中；20 项核心字段含明确待核实项",
+      "evidence": "官网与帮助文档核验；未注册、上传材料或实测",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "updatedAt": "2026-12-14T05:27:11Z",
+      "highlights": [
+        "在 WhatsApp 中学习，减少额外应用安装负担",
+        "短微课配合分步提示和即时反馈",
+        "已有加纳学校研究可用于检视证据边界"
+      ],
+      "facts": [
+        {
+          "label": "2026-12-14 建档范围",
+          "text": "本站从公开来源新建，不是原研究库导入，也不代表本周首发。已检查官网及使用入口，未验证登录后的完整学习流程。",
+          "type": "核验范围",
+          "sources": [
+            "rori-home-20261214",
+            "rori-about-20261214",
+            "rori-paper-2024",
+            "rori-impact-20261214"
+          ]
+        },
+        {
+          "label": "学习入口与机制",
+          "text": "官网提供 WhatsApp 开始入口，描述微课、即时反馈和按表现调难；面向学生补强数学。未发消息或创建账号。",
+          "type": "官方功能事实",
+          "sources": [
+            "rori-home-20261214",
+            "rori-about-20261214"
+          ]
+        },
+        {
+          "label": "2024 年论文不等于当前版本保证",
+          "text": "论文第 4–6 页：11 所加纳学校，637 人参加基线、477 人完成两次测验；报告效应量 0.36。第 7–8 页讨论测验天花板和推广限制。研究作者包含开发机构人员，不能标为完全独立证据。",
+          "type": "原始研究及局限",
+          "sources": [
+            "rori-paper-2024"
+          ]
+        },
+        {
+          "label": "机构摘要与论文范围不同",
+          "text": "机构页面称早期评估约 1000 名学生；所链接论文的完成样本为 477 人。本档案以论文具体版本为准；2026–2027 扩大试验尚不是已完成效果结论。",
+          "type": "来源差异复核",
+          "sources": [
+            "rori-impact-20261214",
+            "rori-paper-2024"
+          ]
+        }
+      ],
+      "unknowns": [
+        "当前产品支持的语言、国家、年龄规则及 WhatsApp 使用条件待逐地区核实。",
+        "不能将早期学校组织使用的结果外推到无人支持的家庭学习。",
+        "机构研究摘要与所链接论文样本口径差异需进一步确认。"
+      ],
+      "catalog": {
+        "origin": "public-research",
+        "syncedAt": "2026-12-14T05:27:11Z",
+        "recordCheckedAt": null,
+        "websites": [
+          "https://rori.ai/"
+        ],
+        "fields": {
+          "公司": "Rising Academies",
+          "国家/地区": "加纳等非洲教育场景；注册地未核实",
+          "分类": "数学",
+          "一句话介绍": "通过 WhatsApp 提供微课、分步提示和按表现调整的数学练习。",
+          "产品亮点": "• 在 WhatsApp 中学习，减少额外应用安装负担\n• 短微课配合分步提示和即时反馈\n• 已有加纳学校研究可用于检视证据边界",
+          "创始人/负责人": "开发机构为 Rising Academies；个人负责人本次未核实",
+          "目标用户": "需要数学补强的学生、教师与家长；官网也列出重学基础的大学生",
+          "学段/教育场景": "中小学数学补强及基础数学重学",
+          "学科/能力领域": "基础数学、数感与代数等；不能据此推断覆盖高阶大学数学",
+          "教学法/学习机制": "微课、支架练习和按当前水平推进；官网与早期论文有对应描述",
+          "教育理念": "改善低资源环境中的数学辅导可及性（官方目标）",
+          "个性化方式": "按表现调整难度和学习节奏；当前算法未核实",
+          "交互与内容来源": "WhatsApp 对话与 Global Proficiency Framework 对齐的课程",
+          "教师/管理员控制": "可在课内或课后组织使用；当前教师后台、家长控制与账号权限待核实",
+          "核心技术": "早期论文描述 NLP/语言模型支持自然语言交互；不能据此认定当前生产版本模型",
+          "学习评估/效果证据": "早期论文报告 0.36 标准差；作者含产品方，存在样本流失、测验天花板和版本外推限制",
+          "商业模式": "官网称学习者免费；学校采购、运营资助与通信费用边界待核实",
+          "融资/阶段": "已有学校应用与研究；产品独立融资未核实",
+          "状态": "公开入口可访问；未登录实测",
+          "资料完整度": "中：本站公开来源新建，非原研究库导入；未披露字段保持待核实。"
         }
       }
     }
@@ -6762,9 +7271,217 @@
       ],
       "evidenceType": "官方功能事实",
       "revisionNote": "早于本期窗口，作为历史补收录，不计本周新变化。"
+    },
+    {
+      "id": "magicschool-20261208-profiles",
+      "productId": "magicschool",
+      "version": 1,
+      "type": "功能更新",
+      "classification": "本期变化",
+      "title": "学生档案汇集测验与学习活动",
+      "before": "此前活动记录分散查看（公告描述）。",
+      "after": "新增按学生查看测验、活动与异常标记的入口。",
+      "availability": "Enterprise；管理员启用名册及可见性，学生须经 SSO 登录。",
+      "impact": "减少跨活动查找；参与度仍不能替代掌握度。",
+      "technology": "名册集成；未披露底层模型。",
+      "limitations": "本次未验证同步准确性；不是学习增益证据。",
+      "announcedAt": "2026-12-08",
+      "availableAt": null,
+      "discoveredAt": "2026-12-14T05:27:11Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "magic-dec2026"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首版；公告仅提供日期，未补造发布时刻。"
+    },
+    {
+      "id": "magicschool-20261208-quiz-collaboration",
+      "productId": "magicschool",
+      "version": 1,
+      "type": "功能更新",
+      "classification": "本期变化",
+      "title": "测验支持共同教师、独立副本与格式迁移",
+      "before": "旧协作边界本次未实测。",
+      "after": "新增协作、复制及 Google Forms/QTI 导入；可导出文档或 QTI。",
+      "availability": "创建者审批共同教师；同一时间一人编辑。复制计入接收者额度。",
+      "impact": "方便共备；独立副本不携带原班学生结果。",
+      "technology": "文件格式互操作，不据此推断 AI 架构。",
+      "limitations": "不同题型迁移保真度待验证。",
+      "announcedAt": "2026-12-08",
+      "availableAt": null,
+      "discoveredAt": "2026-12-14T05:27:11Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "magic-dec2026"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首版；公告仅提供日期，未补造发布时刻。"
+    },
+    {
+      "id": "magicschool-20261208-printables",
+      "productId": "magicschool",
+      "version": 1,
+      "type": "功能更新",
+      "classification": "本期变化",
+      "title": "Printables 生成可打印课堂活动",
+      "before": "此前纸面活动制作流程未复测。",
+      "after": "根据年级与活动描述生成可修改的纸面活动。",
+      "availability": "教师工具入口；具体套餐与地区权限未确认。",
+      "impact": "把生成内容接入线下课堂。",
+      "technology": "AI 生成；未披露模型。",
+      "limitations": "题目与版式仍须教师检查；不能保证正确。",
+      "announcedAt": "2026-12-08",
+      "availableAt": null,
+      "discoveredAt": "2026-12-14T05:27:11Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "magic-dec2026"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首版；公告仅提供日期，未补造发布时刻。"
+    },
+    {
+      "id": "schoolai-20261203-classwork",
+      "productId": "schoolai-jddjc3",
+      "version": 1,
+      "type": "功能更新",
+      "classification": "历史补收录",
+      "title": "纸面作业进入班级诊断：Classwork Review Beta",
+      "before": "本站此前仅记录对话式课堂与反馈定位，未收录纸面作业审核。",
+      "after": "拍摄或上传手写、打印作业，生成建议分数与班级分析。",
+      "availability": "Beta；教师须逐项审核后确认。当前不适用于作文反馈；具体套餐、地区和语言限制未完整披露。",
+      "impact": "让纸面练习也能进入补教与分组判断，保留教师审核环节。",
+      "technology": "官方确认 AI 评分建议；未披露 OCR、模型或评分校准实现。",
+      "limitations": "字迹、照片质量、答案键错误均需人工复核；不能用于无人审核的高风险定分。",
+      "announcedAt": "2026-12-03",
+      "availableAt": null,
+      "discoveredAt": "2026-12-07",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "schoolai-classwork-dec2026",
+        "schoolai-classwork-help"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首次补收录；公告早于本期窗口，不计本周新变化。"
+    },
+    {
+      "id": "openmaic-v160-pbl",
+      "productId": "openmaic",
+      "version": 1,
+      "type": "开源版本更新",
+      "classification": "历史补收录",
+      "title": "OpenMAIC v1.6.0：项目学习辅导与完成报告",
+      "before": "此前本站只收录到 v1.3.0；不把未记录版本误作产品空白。",
+      "after": "PBL 增加辅导伙伴和项目解释板，响应学生作答后再推进步骤，结束时引导查看报告。",
+      "availability": "开源 v1.6.0；在线体验站是否同步未验证。升级有配置迁移要求。",
+      "impact": "把完成项目拆为可反馈的步骤；报告存在不等于能可靠测量能力。",
+      "technology": "发布说明列出 PBL 流程与可选持久化视频队列；未部署验证。",
+      "limitations": "旧模型配置路径已移除，需按官方迁移说明处理；未替用户升级任何安装。",
+      "announcedAt": "2026-12-02T03:44:52Z",
+      "availableAt": "2026-12-02T03:44:52Z",
+      "discoveredAt": "2026-12-14T05:27:11Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "openmaic-v160-release"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首次补收录；公告早于本期窗口，不计本周新变化。"
+    },
+    {
+      "id": "openmaic-v161-recovery",
+      "productId": "openmaic",
+      "version": 1,
+      "type": "开源版本更新",
+      "classification": "历史补收录",
+      "title": "OpenMAIC v1.6.1：附件与对话超限恢复",
+      "before": "v1.6.0 后仍有上下文超限与工作台材料输入问题。",
+      "after": "工作台增加附件缩略图、粘贴/拖放；上下文超限时提供新对话恢复提示。",
+      "availability": "开源 v1.6.1；已保存但退役的模型配置需单独检查，在线站点不同步保证。",
+      "impact": "减少学生陷入反复提交失败；新对话是否保留足够学习上下文须测试。",
+      "technology": "工作台输入与运行时错误处理，发布说明还列出视频参数验证。",
+      "limitations": "不将恢复提示理解为无损记忆；已知问题仍需看版本说明。",
+      "announcedAt": "2026-12-04T04:59:29Z",
+      "availableAt": "2026-12-04T04:59:29Z",
+      "discoveredAt": "2026-12-14T05:27:11Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "openmaic-v161-release"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首次补收录；公告早于本期窗口，不计本周新变化。"
+    },
+    {
+      "id": "d2l-20261203-tutor-controls",
+      "productId": "d2l-lumi",
+      "version": 1,
+      "type": "版本文档更新",
+      "classification": "历史补收录",
+      "title": "Lumi Tutor：资料范围与学生同意控制扩展",
+      "before": "按本次版本说明：扩展课程知识来源与管理选项；旧账号行为未实测。",
+      "after": "文档新增学习者可撤回同意、管理员允许文件上传，以及更多课程知识源说明。",
+      "availability": "Lumi Tutor 为单独付费附加方案；功能依机构配置及发布批次，不推定所有租户已开放。",
+      "impact": "将学生资料接入 Study Mode，同时保留机构控制和来源边界。",
+      "technology": "课程链接的 Drive 文件只供相应课程使用，回答引用原链接（官方文档）。",
+      "limitations": "变更历史标注 12 月 3 日加入；不是搜索结果显示的抓取/更新日。实际账号开放日未确认。",
+      "announcedAt": "2026-12-03",
+      "availableAt": null,
+      "discoveredAt": "2026-12-14T05:27:11Z",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "d2l-dec2026-notes"
+      ],
+      "evidenceType": "官方功能事实；未实测",
+      "revisionNote": "首次补收录；公告早于本期窗口，不计本周新变化。"
     }
   ],
   "articles": [
+    {
+      "id": "schoolai-review-before-reteach-20261214",
+      "productId": "schoolai-jddjc3",
+      "title": "从“自动给分”到“教师决定下一步”",
+      "subtitle": "以纸面作业审核为例：建议分数、审核权与补教决策应当分开。公开文档分析，非实测。",
+      "kind": "教学机制拆解",
+      "verifiedAt": "2026-12-14T05:27:11Z",
+      "sources": [
+        "schoolai-classwork-help"
+      ],
+      "flow": [
+        "提供答案键与作业",
+        "查看建议分数",
+        "教师核对与调整",
+        "定位共同困难",
+        "组织补教并再测"
+      ],
+      "sections": [
+        {
+          "heading": "用户任务：不是把分数填满，而是找出需要再教什么",
+          "body": "官方流程将作业上传、建议分数、班级分析和教师确认连接起来。教师可修改分数或答案键后重新评分；该 Beta 不用于作文反馈。这里核实的是操作流程，不是识别准确率。",
+          "type": "官方功能事实",
+          "sources": [
+            "schoolai-classwork-help"
+          ]
+        },
+        {
+          "heading": "教学机制：评分只是形成性评价的中间环节",
+          "body": "我们的分析：有教学价值的闭环应继续到解释错误、选择教学干预和再次作答。仅展示薄弱点图表仍不足以证明学生已经理解。可迁移的设计是把“下一道诊断题/下一次讲解”与具体作答证据相连，而不是自动贴上能力标签。",
+          "type": "分析推测／设计建议",
+          "sources": []
+        },
+        {
+          "heading": "控制与异常：把不确定性暴露给教师",
+          "body": "建议在类似产品中为低置信度字迹、漏页、答案键冲突与不一致评分提供可见提示，并保留原图、建议值、教师修改值及原因。以上是设计建议，不表示 SchoolAI 已实现这些功能。涉及学生原始作业时，还应先核对学校的数据授权与保存规则。",
+          "type": "设计建议，非已验证功能",
+          "sources": []
+        },
+        {
+          "heading": "怎样验证是否真的有用",
+          "body": "可用教师盲评作基准，记录错误给分、漏报、教师改分比例、审核用时；补教后以新题及延迟测验观察掌握与迁移。应同时比较不同字迹、学科和语言的误差。节省批改时间与提高学习效果是两个指标，不能相互替代。",
+          "type": "待验证研究方案",
+          "sources": []
+        }
+      ]
+    },
     {
       "id": "lumi-review-gate",
       "productId": "d2l-lumi",
@@ -6839,6 +7556,91 @@
     }
   ],
   "issues": [
+    {
+      "id": "2026-12-14",
+      "version": 1,
+      "title": "从学习材料到练习，从课堂记录到教学判断",
+      "windowStart": "2026-12-07T12:00:00+08:00",
+      "windowEnd": "2026-12-14T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "status": "发布中",
+      "asOf": "2026-12-14T05:27:11Z",
+      "generatedAt": "2026-12-14T05:30:02Z",
+      "publishedAt": null,
+      "summary": "本期新入库 Jungle、Knowt、Rori，核实 MagicSchool 3 条本窗口变化；另补收录 SchoolAI、OpenMAIC 与 D2L 的 4 条较早更新。原研究库 111 条完整分页复核，未发现新增或核心字段内容变化；本站现有 114 条档案。新入库不等于产品本周首发。",
+      "eventIds": [
+        "magicschool-20261208-profiles",
+        "magicschool-20261208-quiz-collaboration",
+        "magicschool-20261208-printables"
+      ],
+      "backfillIds": [
+        "schoolai-20261203-classwork",
+        "openmaic-v160-pbl",
+        "openmaic-v161-recovery",
+        "d2l-20261203-tutor-controls"
+      ],
+      "articleIds": [
+        "schoolai-review-before-reteach-20261214"
+      ],
+      "coverage": [
+        "magicschool",
+        "schoolai-jddjc3",
+        "d2l-lumi",
+        "openmaic",
+        "studyfetch-1ho12bm",
+        "hyperknow-o9ft9y",
+        "speak",
+        "snorkl-xoih4e",
+        "jungle",
+        "knowt",
+        "rori"
+      ],
+      "discoveries": [
+        {
+          "productId": "jungle",
+          "summary": "课程材料转练习题，提供语音复习和考试风格练习入口。",
+          "reason": "研究题目质量、干扰项和主动提取；厂商模型评分不等于学生学习增益。",
+          "sources": [
+            "jungle-home-20261214",
+            "jungle-about-20261214",
+            "jungle-pricing-20261214"
+          ],
+          "discoveredAt": "2026-12-14T05:27:11Z"
+        },
+        {
+          "productId": "knowt",
+          "summary": "连接学生材料复习与教师配置的目标导向对话活动。",
+          "reason": "研究教师如何设定角色、预览任务、观察进度；不把自动得分当可靠能力评价。",
+          "sources": [
+            "knowt-home-20261214",
+            "knowt-chat-help-20261214"
+          ],
+          "discoveredAt": "2026-12-14T05:27:11Z"
+        },
+        {
+          "productId": "rori",
+          "summary": "把数学微课与反馈放进 WhatsApp，面向数学补强和低资源学习场景。",
+          "reason": "研究低门槛入口与支架练习，并用原始论文检查效果主张和推广边界。",
+          "sources": [
+            "rori-about-20261214",
+            "rori-paper-2024"
+          ],
+          "discoveredAt": "2026-12-14T05:27:11Z"
+        }
+      ],
+      "catalogAddedCount": 0,
+      "limitations": [
+        "统计窗口固定为北京时间 12 月 7 日 12:00 至 12 月 14 日 12:00；实际执行晚于截止点，不平移窗口。",
+        "12 月 7 日期次未成功发布。本期单独补收录较早变化，不补造上一期成功记录，也不声称覆盖遗漏期间的所有变化。",
+        "新品发现线检查 Jungle、Knowt、Rori 的官网、入口、教育场景及与现有 111 条记录的名称/官网重合；三者是本站首次收录，不是确认本周发布的新品。Jungle 的历史更名关系仍待核实。",
+        "更新线检查 MagicSchool、SchoolAI、D2L Lumi、OpenMAIC、StudyFetch、Hyperknow、Speak、Snorkl。后四者未确认本窗口重要公告；只代表本次所查页面和检索结果，不代表全量无更新。",
+        "完整资料按 40、40、31、0 条四页只读核对，共 111 条；沿用已许可公开字段，不发布原始评分、内部链接或私人备注。同步未提升原库资料的证据等级。",
+        "未登录、购买、上传学生材料、部署或实际体验各产品；地区、语言、学段与套餐限制未完全公开的均保留待核实。",
+        "Rori 的早期论文与机构网页样本口径不同，档案明确区分；未将厂商宣传、自动评分或未完成试验当作独立学习增益证据。",
+        "本期未系统评估所有产品的长期效果或完整隐私合规；尚未得到确切开放日期的功能保留未知。"
+      ],
+      "revisionNote": "首版周度盘点；保留全部历史事件、文章与记录键。公开检索新建的 3 条档案与原库 111 条同步数分开计算。"
+    },
     {
       "id": "2026-11-30-catalog",
       "version": 1,
@@ -6960,6 +7762,18 @@
   ],
   "runs": [
     {
+      "id": "edtech-20261214",
+      "issueId": "2026-12-14",
+      "scheduledFor": "2026-12-14T12:00:00+08:00",
+      "startedAt": "2026-12-14T05:23:52Z",
+      "researchCompletedAt": "2026-12-14T05:27:11Z",
+      "generatedAt": "2026-12-14T05:30:02Z",
+      "publishAttemptedAt": "2026-12-14T05:30:55Z",
+      "verifiedAt": null,
+      "status": "发布中",
+      "note": "独立检出基于远端最新 main；完整分页复核 111 条原库资料，两条检索线完成：3 个官网新建产品、8 个已有产品追踪。上一期未上线的变化按补收录处理；待校验、提交与线上回读。"
+    },
+    {
       "id": "2026-11-30-catalog-manual",
       "issueId": "2026-11-30-catalog",
       "scheduledFor": null,
@@ -6992,12 +7806,20 @@
     {
       "productId": "openmaic",
       "question": "开源版本与在线体验站是否同步，须分别验证。"
+    },
+    {
+      "productId": "rori",
+      "question": "2026-12-14：机构摘要称约 1000 人，而所链接早期论文完成样本为 477 人；需核对版本/样本口径与后续独立试验结果。"
+    },
+    {
+      "productId": "d2l-lumi",
+      "question": "2026-12-14：确认 Lumi Tutor 12 月功能在具体租户的发布批次和权限；12 月 15 日活动尚未发生，不作为已开放功能证据。"
     }
   ],
   "catalogSync": {
-    "syncedAt": "2026-11-30T08:02:00Z",
+    "syncedAt": "2026-12-14T05:27:11Z",
     "sourceCount": 111,
-    "addedCount": 105,
-    "description": "同步研究库「完整资料」全部 111 条产品记录的公开核心字段；不含原始评分、私人笔记与内部链接。同步不代表逐条独立复核。"
+    "addedCount": 0,
+    "description": "本次只读分四页核对完整资料，共 111 条；公开字段经既有去标记规则处理后无内容变化。另由官网研究新建 3 条档案，不计入原库同步数；同步日期不等于独立核验日。"
   }
 }

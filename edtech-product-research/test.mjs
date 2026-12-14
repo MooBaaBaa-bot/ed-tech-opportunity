@@ -13,7 +13,7 @@ test('old announcements cannot be counted as current updates',()=>{const d=struc
 test('DST window preserves local noon, not fixed 168 hours',()=>{const i=data.issues.find(i=>i.id==='2026-11-02-preview');assert(i,'首期历史不得删除');assert.equal((Date.parse(i.windowEnd)-Date.parse(i.windowStart))/3600000,169);for(const x of [i.windowStart,i.windowEnd])assert.equal(new Intl.DateTimeFormat('en-US',{timeZone:i.timezone,hour:'numeric',hourCycle:'h23'}).format(new Date(x)),'12');});
  test('catalog snapshot is complete and preserves all original product IDs',()=>{
  assert(data.catalogSync.sourceCount>=111);
- assert.equal(data.products.filter(p=>p.catalog).length,data.catalogSync.sourceCount);
+ assert.equal(data.products.filter(p=>p.catalog&&p.catalog.origin!=='public-research').length,data.catalogSync.sourceCount);
  assert.equal(new Set(data.products.map(p=>p.name)).size,data.products.length);
  for(const id of ['d2l-lumi','khanmigo','magicschool','speak','openmaic','gauth'])assert(data.products.some(p=>p.id===id));
  for(const p of data.products)assert.equal(Object.keys(p.catalog.fields).length,20);
@@ -33,4 +33,20 @@ test('discoveries are separate from dated releases and have evidence',()=>{
 test('current timezone and historical timezone are independent',()=>{
  assert.equal(data.schedule.timezone,'Asia/Shanghai');assert.equal(data.issues[0].timezone,'Asia/Shanghai');
  assert.equal(data.issues.find(i=>i.id==='2026-11-02-preview').timezone,'America/Los_Angeles');
+});
+
+test('public research profiles do not inflate source sync count',()=>{
+ const publicRows=data.products.filter(p=>p.catalog?.origin==='public-research');
+ assert(publicRows.length>=3);
+ assert.equal(data.catalogSync.sourceCount,data.products.filter(p=>p.catalog).length-publicRows.length);
+ for(const p of publicRows){assert.equal(p.catalog.recordCheckedAt,null);assert(p.verifiedAt);assert(p.facts.some(f=>f.sources.length));}
+ const d=structuredClone(data);d.products.find(p=>p.catalog?.origin==='public-research').catalog.origin='source-import';assert.throws(()=>validate(d));
+ const withFalseDate=structuredClone(data);withFalseDate.products.find(p=>p.catalog?.origin==='public-research').catalog.recordCheckedAt='2026-12-14';assert.throws(()=>validate(withFalseDate));
+ const inflated=structuredClone(data);inflated.catalogSync.sourceCount+=publicRows.length;assert.throws(()=>validate(inflated));
+});
+test('December weekly issue separates current announcements and missed-week backfill',()=>{
+ const issue=data.issues.find(i=>i.id==='2026-12-14');assert(issue);
+ assert.equal(issue.windowStart,'2026-12-07T12:00:00+08:00');assert.equal(issue.windowEnd,'2026-12-14T12:00:00+08:00');
+ assert.equal(issue.discoveries.length,3);assert.equal(issue.catalogAddedCount,0);
+ for(const id of issue.backfillIds){const event=data.events.find(e=>e.id===id);assert(Date.parse(event.announcedAt)<Date.parse(issue.windowStart));assert.equal(event.classification,'历史补收录');}
 });
