@@ -7563,10 +7563,10 @@
       "windowStart": "2026-12-07T12:00:00+08:00",
       "windowEnd": "2026-12-14T12:00:00+08:00",
       "timezone": "Asia/Shanghai",
-      "status": "发布中",
+      "status": "已发布",
       "asOf": "2026-12-14T05:27:11Z",
       "generatedAt": "2026-12-14T05:30:02Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-14T05:32:27Z",
       "summary": "本期新入库 Jungle、Knowt、Rori，核实 MagicSchool 3 条本窗口变化；另补收录 SchoolAI、OpenMAIC 与 D2L 的 4 条较早更新。原研究库 111 条完整分页复核，未发现新增或核心字段内容变化；本站现有 114 条档案。新入库不等于产品本周首发。",
       "eventIds": [
         "magicschool-20261208-profiles",
@@ -7769,9 +7769,9 @@
       "researchCompletedAt": "2026-12-14T05:27:11Z",
       "generatedAt": "2026-12-14T05:30:02Z",
       "publishAttemptedAt": "2026-12-14T05:30:55Z",
-      "verifiedAt": null,
-      "status": "发布中",
-      "note": "独立检出基于远端最新 main；完整分页复核 111 条原库资料，两条检索线完成：3 个官网新建产品、8 个已有产品追踪。上一期未上线的变化按补收录处理；待校验、提交与线上回读。"
+      "verifiedAt": "2026-12-14T05:32:27Z",
+      "status": "已线上核验",
+      "note": "独立检出并整合远端并发更新；只读分页核对 111 条原库记录，新增 3 个公开研究档案，追踪 8 个已有产品。3 条本期变化、4 条历史补收录、1 篇机制分析。内容提交 5cf9c62 的 Pages 构建完成，线上数据/脚本/样式一致，线上 Emilia 校验通过，原书架入口 HTTP 200。上一期未上线，不补造成功记录；本条为真实执行结果而非任务创建结果。"
     },
     {
       "id": "2026-11-30-catalog-manual",
