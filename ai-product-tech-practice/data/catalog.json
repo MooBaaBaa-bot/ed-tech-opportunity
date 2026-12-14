@@ -280,21 +280,44 @@
         "比较无示例、有示例的教学任务生成结果"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "有无示例的输出对照",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Prompting best practices — Use examples effectively",
+          "publisher": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+          "verifiedAt": "2026-12-14",
+          "publishedAt": null
+        },
+        {
+          "title": "Language Models are Few-Shot Learners — abstract, v4",
+          "publisher": "Brown et al. / arXiv",
+          "url": "https://arxiv.org/abs/2005.14165v4",
+          "verifiedAt": "2026-12-14",
+          "publishedAt": "2020-07-22"
+        },
+        {
+          "title": "AI lesson plan generator",
+          "publisher": "MagicSchool",
+          "url": "https://www.magicschool.ai/tools/lesson-plan",
+          "verifiedAt": "2026-12-14",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-07",
         "aptl-09"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-08.v1.0.0.json",
+      "revisionNote": "首次发布；默认对照输出由课程作者模拟编写，不代表模型实测或教学效果证据。"
     },
     {
       "id": "aptl-09",
