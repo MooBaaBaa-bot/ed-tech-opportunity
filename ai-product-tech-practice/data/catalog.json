@@ -328,21 +328,51 @@
         "区分提示约束、程序校验和人工确认，设计异常处理"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "约束与校验责任清单",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Detect and filter harmful content by using Amazon Bedrock Guardrails",
+          "publisher": "Amazon Web Services",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html",
+          "verifiedAt": "2026-12-16",
+          "publishedAt": null
+        },
+        {
+          "title": "Validators — Field validators",
+          "publisher": "Pydantic",
+          "url": "https://pydantic.dev/docs/validation/latest/concepts/validators/",
+          "verifiedAt": "2026-12-16",
+          "publishedAt": null
+        },
+        {
+          "title": "Add human-in-the-loop gates to workflows",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop",
+          "verifiedAt": "2026-12-16",
+          "publishedAt": null
+        },
+        {
+          "title": "How To: Give Feedback — Targeted Feedback",
+          "publisher": "Brisk Teaching",
+          "url": "https://help.briskteaching.com/hc/en-us/articles/39310182411412-How-To-Give-Feedback",
+          "verifiedAt": "2026-12-16",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-08",
         "aptl-10"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-09.v1.0.0.json",
+      "revisionNote": "首次发布。四条评语和版本记录均为教学模拟，未调用模型或发送评语。来源 3 和 4 仅标注更新日期，初次发布日期未明确。"
     },
     {
       "id": "aptl-10",
