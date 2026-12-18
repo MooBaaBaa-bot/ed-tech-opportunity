@@ -383,21 +383,65 @@
         "定义教学任务字段，检查缺失、类型错误和语义错误"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "教学任务字段与错误样例",
-      "sources": [],
+      "sources": [
+        {
+          "title": "RFC 8259 — The JavaScript Object Notation (JSON) Data Interchange Format",
+          "publisher": "IETF / RFC Editor",
+          "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+          "verifiedAt": "2026-12-18",
+          "publishedAt": null
+        },
+        {
+          "title": "Understanding JSON Schema — object",
+          "publisher": "JSON Schema",
+          "url": "https://json-schema.org/understanding-json-schema/reference/object",
+          "verifiedAt": "2026-12-18",
+          "publishedAt": null
+        },
+        {
+          "title": "Structured outputs",
+          "publisher": "Google AI for Developers",
+          "url": "https://aistudio.google.com/docs/structured-output",
+          "verifiedAt": "2026-12-18",
+          "publishedAt": null
+        },
+        {
+          "title": "Create a form with Gemini in Google Forms",
+          "publisher": "Google Docs Editors Help",
+          "url": "https://support.google.com/docs/answer/16346789?hl=en",
+          "verifiedAt": "2026-12-18",
+          "publishedAt": null
+        },
+        {
+          "title": "REST Resource: forms — Grading",
+          "publisher": "Google for Developers",
+          "url": "https://developers.google.com/workspace/forms/api/reference/rest/v1/forms",
+          "verifiedAt": "2026-12-18",
+          "publishedAt": null
+        },
+        {
+          "title": "JSON Schema Validation: A Vocabulary for Structural Validation of JSON (draft-bhutton-json-schema-validation-01)",
+          "publisher": "JSON Schema / Internet-Draft",
+          "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+          "verifiedAt": "2026-12-18",
+          "publishedAt": "2022-06-16"
+        }
+      ],
       "relatedLessons": [
         "aptl-09",
         "aptl-11"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-10.v1.0.0.json",
+      "revisionNote": "首次发布。五份题目草稿均为教学模拟，字段为本课自拟。来源 1 仅标注到月，来源 2 至 5 未确认首次发布日期，来源 6 采用该版草案署明的发布日期。"
     },
     {
       "id": "aptl-11",

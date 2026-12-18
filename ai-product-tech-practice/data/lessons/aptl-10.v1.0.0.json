@@ -1,0 +1,154 @@
+{
+  "id": "aptl-10",
+  "week": 4,
+  "order": 10,
+  "title": "JSON、Schema 与结构化输出",
+  "objectives": [
+    "定义教学任务字段，检查缺失、类型错误和语义错误"
+  ],
+  "estimatedMinutes": 18,
+  "status": "published",
+  "concept": {
+    "summary": "一份 AI 生成的测验能被系统读入，分值也能相加，答案却可能选反。做产品验收时，先后检查 JSON 语法、字段规则和教学内容，就能知道问题该交给谁处理。",
+    "flow": [
+      "读入 JSON 文本",
+      "按 Schema 核对字段",
+      "对照材料核实答案",
+      "交教师预览"
+    ],
+    "paragraphs": [
+      "假设你要把一道阅读题放进题库。学生端要显示题干，计分程序要读取分值，教师预览页还要显示参考答案。先想清楚谁要用哪一项信息，才能决定给模型哪些字段要求。",
+      "JSON 是一种表示数据的文本格式。本课用一对花括号表示一道题，里面每一项都由字段名和对应的值组成。看这两个片段，\"points\":2 和 \"points\":\"2\"。前者给出数字，后者给出一段文字。它们写进对象后都能被 JSON 解析器读懂，读取结果的类型却不同。对象最后一项之后如果多一个逗号，严格解析就会失败。语法依据见来源 1 第 4、6、7 节。",
+      "JSON Schema 用来明确什么样的数据可以通过检查。properties 描述各字段的规则，required 列出必须出现的字段，enum 限定允许的取值。只写了 answer 的取值范围却忘了把它列为必填，一份缺答案的题目仍可能通过。来源 2 的 Properties 和 Required Properties 小节可以对照阅读。",
+      "结构化输出让开发者把期望的字段和取值规则随请求交给支持这些约束的模型接口。评审时，听到“已经让 AI 输出 JSON”，可以问研发两件事。我们只在提示词里描述了格式，还是也给接口传入了 Schema？如果收到不合格的题目，应用会在哪一步拦下它？",
+      "以来源 3 的 Gemini 结构化输出文档为例，开发者可以配置 Schema，接口支持其中一部分规则。文档也提醒开发者在应用中核查具体值。假如两个选项都在允许范围内，选错一个照样能通过枚举检查。已有教师核准答案时可由程序比对，新题则需要回到材料核对。"
+    ],
+    "boundary": "结构规则只覆盖写进去的条件。把 answer 固定为某题的标准答案能检查这一题，却无法替下一篇材料决定答案。发布前还要检查题干有没有歧义，学生预览里是否提前露出了答案。",
+    "misconception": "“把所有字段都设为必填，就不会出现空题干。”如果 question 只要求字符串，空字符串也满足这个类型。练习用 minLength 限制最短长度。只有空格的文本还需要额外检查。 来源 6 是 JSON Schema 2020-12 的验证词汇草案，第 6.1 至 6.3 节说明了枚举、数值范围与字符串长度的规则。",
+    "connection": "第 09 课区分了程序校验和教师判断。这次把校验条件写成一份小型字段说明，第 11 课会用同样的思路检查交给工具的参数。"
+  },
+  "caseStudy": {
+    "title": "Google 表单里的 AI 测验，为什么还要展开答案表？",
+    "audience": "假设你是大学英语教师，准备把一段课堂材料做成课前小测。先跟着官方说明看教师能检查什么，再看开发文档如何表示其中的两项数据。",
+    "journey": [
+      "在电脑上新建 Google 表单，使用 Help me create a form，输入测验要求并点击 Create。",
+      "查看生成的草稿，勾选 Show answer key，检查每道题的答案与分值。",
+      "核对后选择 Create quiz。想象其中一道题的分值正确、答案却选反，想想只预览题干会漏掉什么。"
+    ],
+    "facts": "来源 4 的 Create a quiz with Gemini in Forms 小节说明，使用这个入口生成测验时，系统也会标出正确答案并分配分值。来源 5 的 Grading 对象中，pointValue 是非负整数，correctAnswers 是保存参考答案的对象，自动判分会用到它。",
+    "claim": "官方资料说明了操作流程和公开的数据字段。仅凭答案表可见、分值可读，无法判断生成题目的准确率，也无法判断学生的阅读能力是否提高。",
+    "inference": "高校题库可以让教师在同一屏看到原文、题干、建议答案与分值。若题目问“原文支持哪个结论”，原文只报告相关性，答案却认定存在因果关系，就先留在草稿区。试用时分别统计格式退回和教师纠正答案的次数，便于决定下一步改哪里。",
+    "boundary": "公开的表单数据格式不能证明 Gemini 在生成这份草稿时使用了哪套内部 Schema。下面的 question、points 和 answer 是为了练习而简化的字段，不能直接提交给 Google 表单接口。",
+    "access": "上述生成功能要求符合条件的 Google Workspace 或 Google AI 方案。读完案例即可做练习，无需登录、订阅或上传课程资料。"
+  },
+  "practice": {
+    "mode": "模拟演练",
+    "purpose": "给一份大学英语阅读小测做入库验收。定义三个字段，找出四种错误，留下一个合格样例。先独立判断，再对照下方的观察说明。",
+    "input": "课堂材料（虚构）\n一项自愿参加的问卷调查只报告了阅读时长与词汇测验成绩呈正相关。没有其他证据。\n\n甲  Students who read more tended to score higher.\n乙  Reading more caused students to score higher.\n\n出题要求\n选出超出调查证据的那句话。教师要求本题 2 分，参考答案只供教师核对。\n\n题库通用规则\nquestion 是至少含一个字符的题干，points 是 1 到 5 的整数，answer 只能取“甲”或“乙”。三项都要提供，不自动转换类型或填默认值。\n\n把规则写成 JSON Schema\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"question\": {\"type\": \"string\", \"minLength\": 1},\n    \"points\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 5},\n    \"answer\": {\"enum\": [\"甲\", \"乙\"]}\n  },\n  \"required\": [\"question\", \"points\", \"answer\"]\n}\n\n五份独立的模拟输出，每次只读一行花括号里的内容。\n\nA\n{\"question\":\"哪句话超出了调查证据？\",\"points\":2,\"answer\":\"甲\"}\n\nB\n{\"question\":\"哪句话超出了调查证据？\",\"points\":2}\n\nC\n{\"question\":\"哪句话超出了调查证据？\",\"points\":2,\"answer\":\"乙\"}\n\nD\n{\"question\":\"哪句话超出了调查证据？\",\"points\":2,\"answer\":\"乙\",}\n\nE\n{\"question\":\"哪句话超出了调查证据？\",\"points\":\"2\",\"answer\":\"乙\"}",
+    "steps": [
+      "用 1 分钟写下三个字段各给谁用、允许什么值。先根据调查材料独立选出答案，并写出英文中表明因果的词。",
+      "用 2 分钟只查语法和字段。将每行标成“读不进、缺字段、类型错误或结构合格”。遇到第一处失败就停下，记下具体位置。",
+      "用 2 分钟核对结构合格的记录。逐项对照教师要求的 2 分和你选出的答案，找出可以进入教师预览的那条，并为另一条写一句退回理由。",
+      "用 1 分钟修复四条问题记录。只记改动处即可。再试着将合格样例改成 4 分，看看哪一层会拦下它。",
+      "用 1 分钟对照下方说明，在“实验记录”里保存字段清单和错误样例，在“我的产品判断”里写出一条验收建议。"
+    ],
+    "observe": "A 和 C 都符合这份 Schema。乙的 caused 把相关性说成了因果，所以 A 的答案应改为乙，C 可以进入教师预览。B 缺少 answer，核对材料后补上乙。D 要删去末尾多余的逗号。E 要把字符串 \"2\" 改为数字 2。改成 4 分仍符合题库的通用范围，但违反了本题的 2 分要求，应用可以另行比对教师配置。",
+    "save": "在“实验记录”中用三行写“字段｜类型或选项｜用途”，再用五行写“样例｜最早的问题｜如何处理”。保留合格样例作测试参照。填好两栏后点击保存。",
+    "judgment": "我会让系统自动检查____，根据教师配置另查____。即使结构合格，仍需对照____才能确认答案。"
+  },
+  "quiz": [
+    {
+      "type": "choice",
+      "prompt": "某份 Schema 只在 properties 里规定 points 为整数，required 只列出 question。数据只有一个合格的 question 字段。按这份规则会怎样？",
+      "options": [
+        "通过，points 未被列为必填。",
+        "失败，写在 properties 里的字段都必须出现。",
+        "通过，校验器会自动补上 0 分。"
+      ],
+      "answer": 0,
+      "explanations": [
+        "正确。字段出现时要遵守类型要求，是否必须出现由这里的 required 规定。",
+        "描述字段类型和要求字段出现是两个独立条件。如果每题都需要分值，应把 points 加入 required。",
+        "这里没有补值步骤。检查通过时数据依然缺少 points，后续计分可能受影响。"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "题库允许 1 至 5 分，教师将本次小测的每题分值设为 2。AI 返回了整数 4，且答案与教师核准的答案相同。怎样处理最合适？",
+      "options": [
+        "答案正确，直接按 4 分发布。",
+        "把题库所有课程的分值永久限定为 2。",
+        "按本次小测配置拦下分值冲突，校正并复查后再预览。"
+      ],
+      "answer": 2,
+      "explanations": [
+        "4 在通用范围内，但已经改变这次小测的计分规则。",
+        "这会误伤允许其他分值的测验。限制应作用于本次任务。",
+        "正确。题库规则和当次配置适用范围不同，分值冲突可以由程序明确指出。"
+      ]
+    },
+    {
+      "type": "open",
+      "prompt": "教师要把 AI 生成的讨论活动排进 10 分钟课堂。两段活动各 6 分钟，都有完整文字。用两句话定义时长字段及其检查方法，再给出一个仍需教师判断的问题。",
+      "rubric": [
+        "可把每段的 minutes 设为必填的正整数，单位为分钟。缺值或字符串形式的数字应提示修正。",
+        "程序另算总时长。6 加 6 为 12，超出 10 分钟，应暂缓排入并要求缩短，修改后重查。",
+        "即使总时长合格，教师仍要判断活动是否对准学习目标，例如学生是否实际比较了两条论据。"
+      ]
+    }
+  ],
+  "expectedArtifact": "教学任务字段与错误样例",
+  "sources": [
+    {
+      "title": "RFC 8259 — The JavaScript Object Notation (JSON) Data Interchange Format",
+      "publisher": "IETF / RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+      "verifiedAt": "2026-12-18",
+      "publishedAt": null
+    },
+    {
+      "title": "Understanding JSON Schema — object",
+      "publisher": "JSON Schema",
+      "url": "https://json-schema.org/understanding-json-schema/reference/object",
+      "verifiedAt": "2026-12-18",
+      "publishedAt": null
+    },
+    {
+      "title": "Structured outputs",
+      "publisher": "Google AI for Developers",
+      "url": "https://aistudio.google.com/docs/structured-output",
+      "verifiedAt": "2026-12-18",
+      "publishedAt": null
+    },
+    {
+      "title": "Create a form with Gemini in Google Forms",
+      "publisher": "Google Docs Editors Help",
+      "url": "https://support.google.com/docs/answer/16346789?hl=en",
+      "verifiedAt": "2026-12-18",
+      "publishedAt": null
+    },
+    {
+      "title": "REST Resource: forms — Grading",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/workspace/forms/api/reference/rest/v1/forms",
+      "verifiedAt": "2026-12-18",
+      "publishedAt": null
+    },
+    {
+      "title": "JSON Schema Validation: A Vocabulary for Structural Validation of JSON (draft-bhutton-json-schema-validation-01)",
+      "publisher": "JSON Schema / Internet-Draft",
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "verifiedAt": "2026-12-18",
+      "publishedAt": "2022-06-16"
+    }
+  ],
+  "relatedLessons": [
+    "aptl-09",
+    "aptl-11"
+  ],
+  "publishedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18",
+  "version": "1.0.0",
+  "contentPath": "data/lessons/aptl-10.v1.0.0.json",
+  "revisionNote": "首次发布。五份题目草稿均为教学模拟，字段为本课自拟。来源 1 仅标注到月，来源 2 至 5 未确认首次发布日期，来源 6 采用该版草案署明的发布日期。"
+}
