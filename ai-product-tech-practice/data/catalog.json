@@ -452,21 +452,51 @@
         "定义课程资源查询工具的输入、返回和失败状态，用模拟调用理解职责边界"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "资源工具契约与模拟返回",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Function calling with the Gemini API",
+          "publisher": "Google AI for Developers",
+          "url": "https://aistudio.google.com/docs/function-calling",
+          "verifiedAt": "2026-12-21",
+          "publishedAt": null
+        },
+        {
+          "title": "Add materials to the Classwork page",
+          "publisher": "Google Classroom Help",
+          "url": "https://support.google.com/edu/classroom/answer/9123621?hl=en",
+          "verifiedAt": "2026-12-21",
+          "publishedAt": null
+        },
+        {
+          "title": "Method: courses.courseWorkMaterials.list",
+          "publisher": "Google for Developers",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.courseWorkMaterials/list",
+          "verifiedAt": "2026-12-21",
+          "publishedAt": null
+        },
+        {
+          "title": "REST Resource: courses.courseWorkMaterials",
+          "publisher": "Google for Developers",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.courseWorkMaterials",
+          "verifiedAt": "2026-12-21",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-10",
         "aptl-12"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-11.v1.0.0.json",
+      "revisionNote": "首次发布。课堂资料、工具字段和状态均为教学模拟。四份官方文档未确认首次发布日期，未将文档更新日当作发布日期。"
     },
     {
       "id": "aptl-12",
