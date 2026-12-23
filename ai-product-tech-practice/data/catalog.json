@@ -507,21 +507,58 @@
         "整理 Prompt、数据结构、校验规则和三组测试记录"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "Prompt、数据结构与测试记录",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Prompt design strategies",
+          "publisher": "Google AI for Developers",
+          "url": "https://aistudio.google.com/docs/prompting-strategies",
+          "verifiedAt": "2026-12-23",
+          "publishedAt": null
+        },
+        {
+          "title": "Structured outputs",
+          "publisher": "Google AI for Developers",
+          "url": "https://aistudio.google.com/docs/structured-output",
+          "verifiedAt": "2026-12-23",
+          "publishedAt": null
+        },
+        {
+          "title": "Define success criteria and build evaluations",
+          "publisher": "Anthropic · Claude Platform Docs",
+          "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+          "verifiedAt": "2026-12-23",
+          "publishedAt": null
+        },
+        {
+          "title": "Why should assessments, learning objectives, and instructional strategies be aligned?",
+          "publisher": "Carnegie Mellon University · Eberly Center",
+          "url": "https://www.cmu.edu/teaching/assessment/basics/alignment.html",
+          "verifiedAt": "2026-12-23",
+          "publishedAt": null
+        },
+        {
+          "title": "Create Discussions",
+          "publisher": "Anthology · Blackboard Instructor Help",
+          "url": "https://help.anthology.com/blackboard/instructor/en/interact-with-students/discussions/create-discussions.html",
+          "verifiedAt": "2026-12-23",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-11",
         "aptl-13"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-12.v1.0.0.json",
+      "revisionNote": "首次发布。R7、活动草稿和三组测试均为虚构示例。五份资料未核实首次发布日期，未用网页修改日替代。"
     },
     {
       "id": "aptl-13",
