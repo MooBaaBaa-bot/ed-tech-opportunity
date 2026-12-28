@@ -569,21 +569,58 @@
         "比较无资料和有资料回答，判断不同需求应从哪里入手"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "知识接入方案选择说明",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Long context",
+          "publisher": "Google AI for Developers",
+          "url": "https://aistudio.google.com/docs/long-context",
+          "verifiedAt": "2026-12-28",
+          "publishedAt": null
+        },
+        {
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "publisher": "Patrick Lewis et al. · arXiv",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "verifiedAt": "2026-12-28",
+          "publishedAt": "2020-05-22"
+        },
+        {
+          "title": "About supervised fine-tuning for Gemini models",
+          "publisher": "Google Cloud Documentation",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/supervised-tuning",
+          "verifiedAt": "2026-12-28",
+          "publishedAt": null
+        },
+        {
+          "title": "Making AI Work for Educators: a U-M Generative AI Update",
+          "publisher": "University of Michigan · Office of the Provost",
+          "url": "https://provost.umich.edu/making-ai-work-for-educators-a-u-m-generative-ai-update/",
+          "verifiedAt": "2026-12-28",
+          "publishedAt": null
+        },
+        {
+          "title": "Getting Started with Maizey Canvas Connector",
+          "publisher": "University of Michigan · Information and Technology Services",
+          "url": "https://teamdynamix.umich.edu/TDClient/30/Portal/KB/Article/11416/Getting-Started-with-Maizey-Canvas-Connector",
+          "verifiedAt": "2026-12-28",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-12",
         "aptl-14"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-28",
+      "verifiedAt": "2026-12-28",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-13.v1.0.0.json",
+      "revisionNote": "首次发布。练习中的课程材料和回答均为模拟，未调用模型或训练服务。来源 2 采用 arXiv 首次提交日，其余来源未确认首次发布日期。"
     },
     {
       "id": "aptl-14",
