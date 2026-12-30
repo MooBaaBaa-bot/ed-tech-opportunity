@@ -631,21 +631,65 @@
         "用一篇公开材料设计不同分块方式，观察信息是否完整"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "两种分块方案对照",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Chunk large documents for RAG and vector search in Foundry IQ (Azure AI Search)",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
+          "verifiedAt": "2026-12-30",
+          "publishedAt": null
+        },
+        {
+          "title": "Vector search in Foundry IQ (Azure AI Search)",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview",
+          "verifiedAt": "2026-12-30",
+          "publishedAt": null
+        },
+        {
+          "title": "Configure the Chunk Settings",
+          "publisher": "Dify Docs",
+          "url": "https://docs.dify.ai/en/cloud/use-dify/knowledge/create-knowledge/chunking-and-cleaning-text",
+          "verifiedAt": "2026-12-30",
+          "publishedAt": null
+        },
+        {
+          "title": "Test Knowledge Retrieval",
+          "publisher": "Dify Docs",
+          "url": "https://docs.dify.ai/en/cloud/use-dify/knowledge/test-retrieval",
+          "verifiedAt": "2026-12-30",
+          "publishedAt": null
+        },
+        {
+          "title": "Generate embeddings for search queries and documents",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-generate-embeddings",
+          "verifiedAt": "2026-12-30",
+          "publishedAt": null
+        },
+        {
+          "title": "How do I submit a peer review to an assignment?",
+          "publisher": "Instructure · Canvas Student Guide",
+          "url": "https://community.instructure.com/en/instructure/kb/articles/661217-how-do-i-submit-a-peer-review-to-an-assignment",
+          "verifiedAt": "2026-12-30",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-13",
         "aptl-15"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-14.v1.0.0.json",
+      "revisionNote": "首次发布。练习材料为 Canvas 公开指南的中文转述，分块方式和模拟返回由本课设计。六份资料均未核实首次发布日期，未以网页更新日代替。"
     },
     {
       "id": "aptl-15",
