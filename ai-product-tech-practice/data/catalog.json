@@ -700,21 +700,58 @@
         "对候选片段进行相关性判断，区分没找到和找到了但没用好"
       ],
       "estimatedMinutes": 18,
-      "status": "planned",
+      "status": "published",
       "concept": null,
       "caseStudy": null,
       "practice": null,
       "quiz": null,
       "expectedArtifact": "候选片段排序及误差记录",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Improve the relevance of query responses with a reranker model in Amazon Bedrock",
+          "publisher": "Amazon Web Services",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank.html",
+          "verifiedAt": "2027-01-01",
+          "publishedAt": null
+        },
+        {
+          "title": "Semantic ranking in Foundry IQ (Azure AI Search)",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/semantic-search-overview",
+          "verifiedAt": "2027-01-01",
+          "publishedAt": null
+        },
+        {
+          "title": "Passage Re-ranking with BERT",
+          "publisher": "Rodrigo Nogueira & Kyunghyun Cho · arXiv",
+          "url": "https://arxiv.org/abs/1901.04085",
+          "verifiedAt": "2027-01-01",
+          "publishedAt": "2019-01-13"
+        },
+        {
+          "title": "Query a knowledge base and retrieve data",
+          "publisher": "Amazon Web Services",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-retrieve.html",
+          "verifiedAt": "2027-01-01",
+          "publishedAt": null
+        },
+        {
+          "title": "Configure and customize queries and response generation",
+          "publisher": "Amazon Web Services",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-config.html",
+          "verifiedAt": "2027-01-01",
+          "publishedAt": null
+        }
+      ],
       "relatedLessons": [
         "aptl-14",
         "aptl-16"
       ],
-      "publishedAt": null,
-      "verifiedAt": null,
-      "version": "0.1.0",
-      "contentPath": null
+      "publishedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "version": "1.0.0",
+      "contentPath": "data/lessons/aptl-15.v1.0.0.json",
+      "revisionNote": "首次发布。课程条款、候选顺序和回答均为模拟。来源 3 采用 arXiv 首次提交日，其他文档未确认首次发布日期。"
     },
     {
       "id": "aptl-16",
